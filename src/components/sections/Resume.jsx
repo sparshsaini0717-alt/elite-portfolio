@@ -40,7 +40,7 @@ export const Resume = () => {
               {/* Action Buttons */}
               <div className="flex flex-wrap items-center gap-3">
                 <a
-                  href={resumeData.pdfUrl}
+                  href={`${import.meta.env.BASE_URL}${resumeData.pdfUrl}`}
                   download={resumeData.filename}
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-bold text-xs shadow-lg shadow-indigo-500/20 hover:opacity-95 transition-opacity"
                 >
@@ -49,7 +49,7 @@ export const Resume = () => {
                 </a>
 
                 <a
-                  href={resumeData.pdfUrl}
+                  href={`${import.meta.env.BASE_URL}${resumeData.pdfUrl}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 font-bold text-xs hover:border-slate-700 transition-colors"

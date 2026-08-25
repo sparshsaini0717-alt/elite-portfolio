@@ -5,7 +5,7 @@
  */
 
 export const resumeData = {
-  pdfUrl: "/resume.pdf",
+  pdfUrl: "resume.pdf",
   filename: "Sparsh_Saini_Resume.pdf",
   lastUpdated: "2026",
   version: "B.Tech AI & ML Edition",

@@ -6,6 +6,7 @@ import { GlassCard } from '../ui/GlassCard';
 import { Badge } from '../ui/Badge';
 import { profileData } from '../../data/profile';
 
+
 export const About = () => {
   return (
     <section id="about" className="py-24 relative overflow-hidden bg-slate-950/40">
@@ -23,9 +24,12 @@ export const About = () => {
           <div className="lg:col-span-7 space-y-6">
             <GlassCard className="space-y-6">
               <div className="flex items-center gap-3 border-b border-slate-800 pb-4">
-                <div className="w-10 h-10 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400">
-                  <UserCheck className="w-5 h-5" />
-                </div>
+                {/* Profile Image */}
+  <img 
+  src={import.meta.env.BASE_URL + 'profile.jpeg'} 
+  alt={profileData.name}
+  className="w-16 h-16 rounded-2xl object-cover border-2 border-indigo-500/30 shadow-md"
+/>
                 <div>
                   <h3 className="text-xl font-bold font-display text-white">{profileData.name}</h3>
                   <p className="text-xs text-indigo-400 font-mono">{profileData.title}</p>

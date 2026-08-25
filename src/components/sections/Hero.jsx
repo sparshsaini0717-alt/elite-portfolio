@@ -5,6 +5,7 @@ import { GithubIcon, LinkedinIcon, TwitterIcon } from '../ui/SocialIcons';
 import { profileData } from '../../data/profile';
 import { socialsData } from '../../data/socials';
 
+
 export const Hero = () => {
   const [currentTextIndex, setCurrentTextIndex] = useState(0);
   const [displayedText, setDisplayedText] = useState('');
@@ -167,10 +168,10 @@ export const Hero = () => {
               <div className="absolute inset-0 rounded-full bg-slate-900 border-2 border-indigo-500/30 overflow-hidden shadow-2xl">
                 {/* Profile Image */}
                 <img
-                  src={profileData.avatarUrl}
-                  alt={profileData.avatarAlt}
-                  className="w-full h-full object-cover filter brightness-105 hover:scale-105 transition-transform duration-500"
-                />
+  src={import.meta.env.BASE_URL + 'profile.jpeg'}
+  alt={profileData.avatarAlt}
+  className="w-full h-full object-cover filter brightness-105 hover:scale-105 transition-transform duration-500"
+/>
               </div>
 
               {/* Floating Stat Badge Top Right */}
